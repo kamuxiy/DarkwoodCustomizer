@@ -21,7 +21,9 @@
 param(
     [string]$Dll = "",
     [string]$OutDir = "",
-    [string]$UpstreamDll = ""
+    [string]$UpstreamDll = "",
+    [string]$GameManaged = "",
+    [string]$BepInExCore = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -30,9 +32,15 @@ $root = Split-Path $here -Parent
 if (-not $Dll) { $Dll = Join-Path $root "dist\amione.DarkwoodCustomizer.dll" }
 if (-not $OutDir) { $OutDir = $root }
 if (-not (Test-Path $Dll)) { Write-Host "[x] 找不到 DLL: $Dll" -ForegroundColor Red; exit 1 }
+New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 
 if ($UpstreamDll) {
     if (-not (Test-Path $UpstreamDll)) { Write-Host "[x] 找不到上游 DLL: $UpstreamDll" -ForegroundColor Red; exit 1 }
+    $parent = Split-Path (Split-Path $UpstreamDll -Parent) -Parent
+    if (-not $BepInExCore) { $BepInExCore = Join-Path $parent "core" }
+    if (-not $GameManaged) { $GameManaged = Join-Path $parent "Darkwood_Data\Managed" }
+    if (Test-Path $BepInExCore) { $env:BEPINEX_CORE = $BepInExCore }
+    if (Test-Path $GameManaged) { $env:GAME_MANAGED = $GameManaged }
     Write-Host "[*] 校验成品是否为该上游 DLL 的正确汉化结果"
     $project = Join-Path $here "patcher\zhpatch.csproj"
     & dotnet build $project -c Release -v q --nologo | Out-Null
