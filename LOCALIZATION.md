@@ -22,6 +22,7 @@ localization/
   patcher/                zhpatch：dump 列字面量 / apply 打补丁 / cfg 译配置文件
   lib/Mono.Cecil.dll      打补丁用的 Cecil
   apply-zh.ps1            一步到位：备份、补 DLL、补 cfg、写回
+  package-release.ps1     打发布包（与上游同名 DarkwoodCustomizer.zip，只含 DLL）
 dist/                  成品 DLL 与已译好的 cfg
 ```
 
@@ -54,10 +55,11 @@ dist/                  成品 DLL 与已译好的 cfg
 打补丁后发布前，逐项确认：
 
 1. `apply-zh.ps1` 输出 `unused=0`，且 `cfg` 模式 `unmapped=0`。
-2. 原目录里的 DLL / cfg 备份仍在，取值未被改动（只改键名与注释）。
-3. 进游戏逐窗口目检：主设置、物品生成器、敌人生成器、效果管理器、自定义数据、界面管理器、背包编辑器。
-4. 中文有字形（无豆腐块）、长说明按 CJK 规则换行、窄按钮不截字。
-5. 保存设置后重启，确认取值与键名仍正确对应、没有回默认。
+2. `package-release.ps1 -UpstreamDll <同版本上游 DLL>` 哈希校验通过（拒绝旧成品）。
+3. 原目录里的 DLL / cfg 备份仍在，取值未被改动（只改键名与注释）。
+4. 进游戏逐窗口目检：主设置、物品生成器、敌人生成器、效果管理器、自定义数据、界面管理器、背包编辑器。
+5. 中文有字形（无豆腐块）、长说明按 CJK 规则换行、窄按钮不截字。
+6. 保存设置后重启，确认取值与键名仍正确对应、没有回默认。
 
 ## 界面几个取舍
 

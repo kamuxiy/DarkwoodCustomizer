@@ -24,14 +24,18 @@
 
 ## 安装
 
-1. 先按上游的方式装好 BepInEx 与模组本体（至少运行过一次游戏，让 `BepInEx/config/amione.DarkwoodCustomizer.cfg` 生成）。
+推荐直接用 [Releases](https://github.com/kamuxiy/DarkwoodCustomizer/releases) 里对应版本的 `DarkwoodCustomizer.zip`（压缩包内就是插件 DLL，和上游发布包格式一致）：
+
+1. 先按上游方式装好 BepInEx 与模组本体，并至少运行过一次游戏（让 `BepInEx/config/amione.DarkwoodCustomizer.cfg` 生成）。
 2. **退出游戏**。
-3. 用 `dist/amione.DarkwoodCustomizer.dll` 覆盖 `BepInEx/plugins/amione.DarkwoodCustomizer.dll`。
-4. 二选一：
-   - 用 `dist/amione.DarkwoodCustomizer.cfg` 覆盖 `BepInEx/config/` 下同名文件（**会重置为你当前设置的默认值**），或
-   - 自己跑 `localization/apply-zh.ps1`，它只改配置的键名和注释，**取值一条不动**（推荐，尤其是已经调过设置的人）。
+3. 把压缩包里的 `amione.DarkwoodCustomizer.dll` 解压覆盖到 `BepInEx/plugins/`。
+4. 配置文件二选一：
+   - 用 `dist/amione.DarkwoodCustomizer.cfg` 覆盖到 `BepInEx/config/`（键名说明是中文，但**会把取值重置为默认**），或
+   - 跑 `localization/apply-zh.ps1`（推荐，已经调过设置的人用这个，只改键名和注释，**取值一条不动**）。
 
 进游戏按 `F2` 打开设置界面。
+
+发布包只含 DLL、不含 cfg，这一点和上游一致：cfg 缺失时会自动生成，直接塞一份反而会覆盖玩家自己的设置。
 
 ## 上游更新后怎么办
 
@@ -43,6 +47,16 @@ cd localization
 ```
 
 脚本会先编译补丁工具，再逐条替换字符串，遇到上游改过的文案会在结尾列出 `UNUSED`，按提示改 `translations.tsv` 即可。
+
+## 发布新版本
+
+每个版本都随包提供现成 DLL（`DarkwoodCustomizer.zip`，与上游同名同结构），步骤：
+
+1. 下载上游对应版本的 release DLL。
+2. `cd localization && .\apply-zh.ps1 -DllPath <上游 DLL 路径> -ConfigPath <对应 cfg>` 产出汉化 DLL，放进 `dist/`。
+3. `.\package-release.ps1 -UpstreamDll <上游 DLL 路径>`：先按译文重打一遍并与 `dist/` 成品对比 SHA256，不一致就报错（防错发旧成品），通过后打出 zip 并打印 SHA256。
+4. `gh release create v<上游版本>-zh-cn.N DarkwoodCustomizer.zip --title ... --notes ...`，把 SHA256 写进说明。
+5. 同时提交 `dist/` 里的新成品与必要的译文补充。
 
 ## 已汉化范围
 
