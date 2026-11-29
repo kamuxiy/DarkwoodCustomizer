@@ -1,0 +1,26 @@
+!Mod
+Camera
+Characters
+Cheats
+Crafting
+CustomItems
+Defenses
+Effects
+Enemies
+Generator
+Hotkeys
+Inventories
+Items
+Loot
+Player
+RandomInventories
+Skills
+Skills - Tier 1 - Negative
+Skills - Tier 1 - Positive
+Skills - Tier 2 - Negative
+Skills - Tier 2 - Positive
+Skills - Tier 3 - Negative
+Skills - Tier 3 - Positive
+Skills - Tier 4 - Positive
+Time
+UI

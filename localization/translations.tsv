@@ -1,0 +1,829 @@
+[Defenses]	[防御]
+[Enemies]	[敌人]
+CustomItems	自定义物品
+Effects	效果
+RandomInventories	随机背包
+!Mod	!模组
+Camera	相机
+Cheats	作弊
+Crafting	制作
+Defenses	防御
+Enemies	敌人
+Generator	发电机
+Hotkeys	快捷键
+Inventories	背包
+Loot	战利品
+Player	玩家
+Skills	技能
+Time	时间
+UI	界面
+Skills - Tier 1 - Negative	技能 - 一级 - 负面
+Skills - Tier 1 - Positive	技能 - 一级 - 正面
+Skills - Tier 2 - Negative	技能 - 二级 - 负面
+Skills - Tier 2 - Positive	技能 - 二级 - 正面
+Skills - Tier 3 - Negative	技能 - 三级 - 负面
+Skills - Tier 3 - Positive	技能 - 三级 - 正面
+Skills - Tier 4 - Positive	技能 - 四级 - 正面
+Version	版本
+Save Cursor Position	保存光标位置
+Apply Effect	应用效果
+Barricade Heal Interval	路障自愈间隔
+Barricade Heal Percent	路障自愈百分比
+Barricade Health Modification	路障生命修改
+Barricade Health Multiplier	路障生命倍率
+BearTrap Auto Recharge	捕兽夹自动重置
+BearTrap Damage	捕兽夹伤害
+BearTrap Recharge Time	捕兽夹重置时间
+BearTrap Recover Items	捕兽夹回收物品
+BearTrap Recovery	捕兽夹回收
+Camera Zoom Factor	相机缩放倍数
+Can see behind walls	透视墙体
+Cant Get Interrupted	攻击不被打断
+ChainTrap Auto Recharge	锁链陷阱自动重置
+ChainTrap Damage	锁链陷阱伤害
+ChainTrap Recharge Time	锁链陷阱重置时间
+ChainTrap Recover Items	锁链陷阱回收物品
+ChainTrap Recovery	锁链陷阱回收
+Crafting Window Down Slots	制作窗口下侧格位
+Crafting Window Right Slots	制作窗口右侧格位
+Crafting Window X Offset	制作窗口 X 偏移
+Crafting Window Z Offset	制作窗口 Z 偏移
+Creature Enemy Multiplier During Daytime	白天敌人数量倍率
+Creature Enemy Multiplier During Nighttime	夜间敌人数量倍率
+Creature Spawn Chance During Daytime	白天生物生成概率
+Creature Spawn Chance During Nighttime	夜间生物生成概率
+Creatures always know where player is	生物始终知道玩家位置
+Daytime Flow	白天流速
+Disable Healthbar	禁用血条
+Disable Lives	禁用命数
+Disable Night Floor Gore (Requires Save Reload)	禁用夜间地面血迹（需重载存档）
+Disable Post FX	禁用后期特效
+Disable Skillbar (current effects)	禁用技能条（当前效果）
+Disable Staminabar	禁用耐力条
+Disable UI/HUD	禁用界面/HUD
+Disable Vignette	禁用暗角
+Effect Duration	效果时长
+Effect Interval	效果间隔
+Effect Modifier	效果强度
+Effect Type	效果类型
+Enable Acid Blood	启用酸血
+Enable Adrenaline	启用肾上腺素
+Enable Appetite	启用食欲
+Enable Barricade Healing	启用路障自愈
+Enable BearTrap Damage Modification	启用捕兽夹伤害修改
+Enable Careful Step	启用轻步
+Enable ChainTrap Damage Modification	启用锁链陷阱伤害修改
+Enable Chameleon	启用变色龙
+Enable Crafting Modification	启用制作修改
+Enable Crafting Recipes Modification	启用制作配方修改
+Enable Debug Logs	启用调试日志
+Enable Debug Logs for Characters	启用角色调试日志
+Enable Debug Logs for Items	启用物品调试日志
+Enable Debug Logs for Workbench	启用工作台调试日志
+Enable Eagle Eye	启用鹰眼
+Enable Fearful	启用恐惧
+Enable Free Crafting	启用免费制作
+Enable Global Max Durability	启用全局最大耐久
+Enable Global Stack Size	启用全局堆叠数量
+Enable Godmode	启用无敌模式
+Enable Hotbar Modification	启用快捷栏修改
+Enable Inventory Modification	启用背包修改
+Enable Json Reload Messages	启用 JSON 重载消息
+Enable Loot Respawn	启用战利品重生
+Enable Moth	启用飞蛾
+Enable Mushroom Healing	启用蘑菇治疗
+Enable Mushroom Respawn	启用蘑菇重生
+Enable Navigator	启用领航
+Enable Noclip	启用穿墙(Noclip)
+Enable Poison Vulnerability	启用毒素脆弱
+Enable Runner	启用奔跑者
+Enable Scream	启用尖叫
+Enable Section	启用本节
+Enable Shadows	启用阴影
+Enable Shaky Hands	启用手抖
+Enable Third Eye	启用第三只眼
+Enable Trader Modification	启用商贩修改
+Enable Vitality	启用活力
+Enable Weak Lungs	启用肺弱
+Enable Weak Regeneration	启用再生缓慢
+Enable Weakness	启用虚弱
+Enable Workbench Modification	启用工作台修改
+Enable modification of skills	启用技能修改
+Generator Infinite Fuel	发电机无限燃料
+Generator Modifier	发电机倍率
+Give Item Amount	给予物品数量
+Give Item Button	给予物品按钮
+Give Item with Name	按名称给予物品
+Global Max Durability	全局最大耐久
+Global Stack Resize	全局堆叠数量
+Health Regen Interval	生命再生间隔
+Health Regen Modifier	生命再生倍率
+Health Regen Value	生命再生量
+Hotbar Down Slots	快捷栏下侧格位
+Hotbar Right Slots	快捷栏右侧格位
+Infinite Stamina	无限耐力
+Infinite Stamina Effect	无限耐力效果
+Inventory Down Slots	背包下侧格位
+Inventory Right Slots	背包右侧格位
+Invisible	隐身
+Load Mod Defaults First	先加载模组默认值
+Loot Respawn Per Day	每日战利品重生次数
+Loot Respawn Time	战利品重生时间
+Max Health	最大生命值
+Max Stamina	最大耐力
+Mushroom Respawn Per Day	每日蘑菇重生次数
+Mushroom Respawn Time	蘑菇重生时间
+Nighttime Flow	夜间流速
+Note	说明
+Note1	说明1
+Note2	说明2
+Only Player Can Damage Barricades	仅玩家可破坏路障
+Open Custom Data	打开自定义数据
+Open Customizer UI	打开自定义器界面
+Open Effect Manager	打开效果管理器
+Open Enemy Spawner	打开敌人生成器
+Open Inventory Editor	打开背包编辑器
+Open Item Spawner	打开物品生成器
+Open UI Manager	打开界面管理器
+Player Eagle Eye Distance	玩家鹰眼视距
+Player FoV	玩家视野(FoV)
+Player FoV at Night Only	仅在夜间应用玩家视野
+Player Sight Distance	玩家视距
+README	说明
+Remove All Effects	移除所有效果
+Remove Effect	移除效果
+Remove Excess Slots	移除多余格位
+Reset Well	重置水井
+Run Speed	奔跑速度
+Run Speed Modifier	奔跑速度倍率
+Set Current Time	设定当前时间
+Set Time	设定时间
+Spawn Character	生成角色
+Spawn Character with Name	按名称生成角色
+Stamina Drain Value	耐力消耗量
+Stamina Regen Value	耐力回复量
+Stop Time	停止时间
+Storage X Offset	储物 X 偏移
+Storage Z Offset	储物 Z 偏移
+Thank you	感谢
+Toggle Free Crafting	切换免费制作
+Toggle Godmode	切换无敌模式
+Toggle HUD/UI	切换界面/HUD
+Toggle Infinite Stamina	切换无限耐力
+Toggle Invisible	切换隐身
+Toggle Noclip	切换穿墙(Noclip)
+Toggle Time Stop	切换时间停止
+Trader Down Slots	商贩下侧格位
+Trader Right Slots	商贩右侧格位
+TraderBuy Window X Offset	购买窗口 X 偏移
+TraderBuy Window Z Offset	购买窗口 Z 偏移
+TraderClose Button X Offset	关闭按钮 X 偏移
+TraderClose Button Z Offset	关闭按钮 Z 偏移
+TraderInventory Window X Offset	商贩背包窗口 X 偏移
+TraderInventory Window Z Offset	商贩背包窗口 Z 偏移
+TraderSell Window X Offset	出售窗口 X 偏移
+TraderSell Window Z Offset	出售窗口 Z 偏移
+Try to load unused items	尝试加载未使用物品
+Walk Speed	行走速度
+Workbench Down Slots	工作台下侧格位
+Workbench Right Slots	工作台右侧格位
+A brief description of what the item is.	物品的简短说明。
+Custom Data Files	自定义数据文件
+Customizer	自定义器
+How long the effect lasts, 0 means permanent.	效果持续时间，0 表示永久。
+How many of the item are needed. Decimal values work for items with durability, like gasoline.	需要多少个该物品。有耐久的物品（如汽油）可填小数。
+How often the effect applies, used by damage over time effects.	效果的应用频率，用于持续伤害类效果。
+Inventory Editor: Container	背包编辑器：容器
+Inventory Editor: Hotbar	背包编辑器：快捷栏
+Inventory Editor: Item Quickpick	背包编辑器：物品快速拾取
+Inventory Editor: Player	背包编辑器：玩家
+New Item	新物品
+The amount of experience gained when the item is used.	使用该物品时获得的经验值。
+The animation frame at which aiming finishes.	瞄准动作结束时的动画帧。
+The animation frame at which the attack can happen.	可以开始攻击的动画帧。
+The animation library used by the item.	该物品使用的动画库。
+The armor value of the item.	物品的护甲值。
+The barricade damage of the special attack.	特殊攻击对路障的伤害。
+The burn damage per tick of the flamethrower, only applies to flamethrowers.	火焰喷射器每跳的燃烧伤害，仅对火焰喷射器有效。
+The chance the item drops, from 0 to 1.	物品掉落的概率，0 到 1。
+The chance the item spawns, from 0 to 1.	物品生成的概率，0 到 1。
+The contact damage of the flamethrower's flame, only applies to flamethrowers.	火焰喷射器火焰的接触伤害，仅对火焰喷射器有效。
+The crafting level required to craft the item.	制作该物品所需的制作等级。
+The damage of the special attack.	特殊攻击的伤害。
+The damage output of the item.	物品的伤害输出。
+The damage the attack deals to barricades and doors.	攻击对路障和门造成的伤害。
+The damage the attack deals to the player.	攻击对玩家造成的伤害。
+The delay before the effect starts.	效果开始前的延迟。
+The display name of the item in the game.	物品在游戏中的显示名称。
+The drag of the flamethrower's rigidbody, only applies to flamethrowers.	火焰喷射器刚体的阻力，仅对火焰喷射器有效。
+The durability drained per use.	每次使用消耗的耐久。
+The durability drained when dealing barricade damage.	造成路障伤害时消耗的耐久。
+The durability drained when dealing damage.	造成伤害时消耗的耐久。
+The durability drained when dealing special barricade damage.	造成特殊路障伤害时消耗的耐久。
+The durability drained when dealing special damage.	造成特殊伤害时消耗的耐久。
+The durability regenerated over time.	随时间恢复的耐久。
+The experience awarded by the rotten item.	腐烂物品给予的经验值。
+The field of view while aiming.	瞄准时的视野。
+The fire mode of a weapon: semi, burst, fullauto/auto, or single.	武器的开火模式：semi（单发）、burst（点射）、fullauto/auto（全自动）或 single（单次）。
+The firing rate of the weapon.	武器的射速。
+The internal name of the attack, read only, it comes from the game's own attack sensor.	攻击的内部名称，只读，来自游戏自身的攻击判定。
+The item ID that can drop.	可掉落的物品 ID。
+The item ID the item rots into, used by mushrooms.	物品腐烂后变成的物品 ID，用于蘑菇。
+The item ID used as an ingredient.	作为材料使用的物品 ID。
+The item produced by the recipe.	配方产出的物品。
+The item type that can spawn.	可以生成的物品类型。
+The item's icon, requires an item ID.	物品的图标，需要物品 ID。
+The item's selling price.	物品的售价。
+The items and amounts needed to craft the resource, format: { "itemId": amount }.	制作该资源所需的物品及数量，格式：{ "itemId": amount }。
+The items required to repair the item, format: { "itemId": amount }. The amount is the durability amount for items with durability, otherwise the item count.	修理该物品所需的物品，格式：{ "itemId": amount }。对耐久物品而言数量即耐久值，否则为物品数量。
+The list of attacks the character can use.	角色可以使用的攻击列表。
+The list of items the entity can drop.	该实体可掉落的物品列表。
+The list of random inventory presets.	随机背包预设列表。
+The max stack amount of the rotten item.	腐烂物品的最大堆叠数量。
+The maximum aim distance.	最大瞄准距离。
+The maximum ammo capacity of the weapon.	武器的最大弹药容量。
+The maximum amount of the item that can drop.	物品可掉落的最大数量。
+The maximum amount of the item that can spawn.	物品可生成的最大数量。
+The maximum durability of the item.	物品的最大耐久。
+The maximum health of the character.	角色的最大生命值。
+The maximum stack amount of the item.	物品的最大堆叠数量。
+The message shown when the item breaks.	物品损坏时显示的消息。
+The minimum aim distance.	最小瞄准距离。
+The minimum amount of the item that can drop.	物品可掉落的最小数量。
+The minimum amount of the item that can spawn.	物品可生成的最小数量。
+The number of projectiles fired per shot.	每次射击发射的弹丸数量。
+The number of shots in a burst.	点射的连发次数。
+The number of slots added when the item is picked up.	拾取该物品时增加的格位数量。
+The quantity of the resource produced.	产出资源的数量。
+The range at which the attack sound is heard.	攻击声的可听范围。
+The recoil of the weapon.	武器的后坐力。
+The reload type: magazine reloads the whole clip, single uses one item per bullet.	装填类型：magazine 装填整弹夹，single 每颗子弹消耗一个物品。
+The running speed of the character.	角色的奔跑速度。
+The selling price of the rotten item.	腐烂物品的售价。
+The sound played for the second attack.	第二次攻击播放的声音。
+The sound played when attacking.	攻击时播放的声音。
+The sound played when reloading.	装填时播放的声音。
+The sound played when the clip is empty.	弹夹为空时播放的声音。
+The sound played when the effect activates.	效果激活时播放的声音。
+The sound played when the item is activated.	物品激活时播放的声音。
+The sound played when the item is deactivated.	物品取消激活时播放的声音。
+The sound played when the item is destroyed.	物品被摧毁时播放的声音。
+The sound played when the item is hidden.	物品被收起时播放的声音。
+The sound played when the item is picked up.	物品被拾取时播放的声音。
+The sound played when the player starts aiming.	玩家开始瞄准时播放的声音。
+The sound played when the player stops aiming.	玩家停止瞄准时播放的声音。
+The stamina drained per attack.	每次攻击消耗的耐力。
+The stamina drained per special attack.	每次特殊攻击消耗的耐力。
+The strength of the effect, most effects use 1 as the default.	效果的强度，大多数效果默认值为 1。
+The type of ammo the item uses, requires an item ID.	物品使用的弹药类型，需要物品 ID。
+The walking speed of the character.	角色的行走速度。
+The zoom level while aiming.	瞄准时的缩放级别。
+When true, the item never loses durability.	为 true 时，物品永不损失耐久。
+When true, the item never runs out of ammo.	为 true 时，物品永不会耗尽弹药。
+Whether aiming can be resumed after releasing the aim button.	松开瞄准键后能否继续瞄准。
+Whether aiming does not slow the player down.	瞄准时是否不降低玩家移速。
+Whether custom loot is active for the entity.	该实体是否启用自定义战利品。
+Whether durability is ignored when selling the item.	出售该物品时是否忽略耐久。
+Whether durability regenerates while the item is not in use.	物品未被使用时耐久是否恢复。
+Whether durability stacks with the stack amount.	耐久是否随堆叠数量叠加。
+Whether firing drains ammo.	开火是否消耗弹药。
+Whether firing drains durability.	开火是否消耗耐久。
+Whether the attack does not interrupt the player.	攻击是否不会打断玩家。
+Whether the attack is a ranged attack, read only.	攻击是否为远程攻击，只读。
+Whether the effect shows the poison overlay.	效果是否显示中毒覆盖层。
+Whether the effect stops bleeding.	效果是否止血。
+Whether the effect stops poison.	效果是否解毒。
+Whether the entity's default loot is replaced, otherwise custom loot fills the empty slots.	是否替换该实体的默认战利品，否则自定义战利品只填充空格位。
+Whether the item adds a hotbar slot.	物品是否增加一个快捷栏格位。
+Whether the item adds an inventory slot.	物品是否增加一个背包格位。
+Whether the item can be aimed.	物品能否被瞄准。
+Whether the item can be examined.	物品能否被检视。
+Whether the item can be placed in the world.	物品能否放置在世界中。
+Whether the item can be recovered after being thrown.	物品被投掷后能否回收。
+Whether the item can be reloaded.	物品能否装填。
+Whether the item can be repaired.	物品能否修理。
+Whether the item can be stacked in inventory.	物品能否在背包中堆叠。
+Whether the item can be thrown.	物品能否被投掷。
+Whether the item can be used for cooking.	物品能否用于烹饪。
+Whether the item can cut enemies in half.	物品能否将敌人劈成两半。
+Whether the item cannot be used while aiming.	瞄准时是否无法使用该物品。
+Whether the item emits natural light.	物品是否发出自然光。
+Whether the item gives a skill slot.	物品是否给予技能格位。
+Whether the item grants night vision.	物品是否提供夜视。
+Whether the item grants poison immunity.	物品是否提供毒素免疫。
+Whether the item has durability.	物品是否有耐久。
+Whether the item is a firearm.	物品是否为枪械。
+Whether the item is a flashlight.	物品是否为手电筒。
+Whether the item is a map.	物品是否为地图。
+Whether the item is a melee weapon.	物品是否为近战武器。
+Whether the item is a repair kit.	物品是否为修理工具。
+Whether the item is a workbench upgrade.	物品是否为工作台升级。
+Whether the item is ammunition.	物品是否为弹药。
+Whether the item is armor.	物品是否为护甲。
+Whether the item is dropped when the player releases the aim button.	玩家松开瞄准键时物品是否掉落。
+Whether the item is not removed from inventory when used.	使用时物品是否不从背包移除。
+Whether the item is placed in the world when used.	使用时物品是否放置到世界中。
+Whether the item needs to be on the hotbar to be used.	物品是否需要放在快捷栏上才能使用。
+Whether the item protects the player from shadows.	物品是否保护玩家免受阴影伤害。
+Whether the item requires ammunition.	物品是否需要弹药。
+Whether the item spills liquid when aimed.	物品瞄准时是否洒出液体。
+Whether the item takes damage when the player is hit.	玩家被击中时物品是否受损。
+Whether the rotten item can be stacked.	腐烂物品能否堆叠。
+Whether the rotten item can be used for cooking.	腐烂物品能否用于烹饪。
+Whether the weapon has no muzzle flash.	武器是否没有枪口火焰。
+Whether the wolf will not steal the item.	狼是否不会偷走该物品。
+Whether using the item restores health.	使用该物品是否恢复生命。
+Skills - 	技能 - 
+Added key	已添加键
+Key already exists	键已存在
+Applied 	已应用 
+Error applying effect: 	应用效果出错： 
+Player effects not available yet	玩家效果尚不可用
+Barricades	路障
+Beartraps	捕兽夹
+Camera & UI	相机与界面
+Chaintraps	锁链陷阱
+Change Time	修改时间
+Durability	耐久
+General	通用
+Items & Crafting	物品与制作
+Menus	菜单
+Mushrooms	蘑菇
+Positioning	位置
+Slots	格位
+Spawn Chances	生成概率
+Spawn Multiplier	生成倍率
+Speed	速度
+Stack Sizes	堆叠数量
+Stamina	耐力
+Stats	属性
+Time Flow	时间流逝
+Toggles	开关
+Failed to close custom UI: 	关闭自定义界面失败： 
+No container is open. Open a drawer, cabinet, corpse or trader and press F8.	没有打开任何容器。打开抽屉、柜子、尸体或商贩，然后按 F8。
+ settings	 个设置
+Add	添加
+Added key 	已添加键 
+Available keys:	可用键：
+Delete Key	删除键
+Deleted key	已删除键
+Editing: 	正在编辑： 
+Reload	重载
+Save	保存
+Select a file in the Custom Data window	请在自定义数据窗口中选择一个文件
+Select a key on the left	请在左侧选择一个键
+Changes apply with the Save button in the editor	改动会在点击编辑器中的保存按钮后生效
+Select a file to edit in the editor window	请在编辑器窗口中选择要编辑的文件
+No config sections found	未找到任何配置分区
+Plugin not loaded yet	插件尚未加载
+ items	 个项
+ keys	 个键
+list with 	列表，含 
+object with 	对象，含 
+Add Attack	添加攻击
+Attack 	攻击 
+Attacks is not an array	Attacks 不是数组
+Barricade	路障
+:\n	：\n
+Error: 	错误： 
+Reset	重置
+Active	启用中
+Dur	时
+Duration	持续时长
+Error removing effect: 	移除效果出错： 
+Int	隔
+Interval	间隔时间
+Mod	强
+Modifier	强度值
+Remove	移除
+Removed 	已移除 
+Add Item	添加物品
+Add List	添加列表
+Add Object	添加对象
+Item 	物品 
+Add Key	添加键
+Added key, edit its value on the new row	已添加键，请在新行中编辑它的值
+The value was removed	值已被移除
+This is a single value, edit it from the property list	这是一个单一值，请在属性列表中编辑
+Open	打开
+ (	 (
+ (Esc cancels)	 （Esc 取消）
+)	)
+Change	更改
+Press keys...	按下按键...
+Click the ? button next to any setting to see its description here.	点击任意设置旁的 ? 按钮，可在这里看到它的说明。
+Amount must be a positive number	数量必须是正数
+Cleared slot	已清空格位
+Edit slot 	编辑格位 
+Set	设置
+Set slot to 	将格位设为 
+ x	 x
+(empty)	（空）
+Clear	清空
++ Slot	+ 格位
+- Slot	- 格位
+Slots: 	格位： 
+Chance	概率
+Max	最大
+Min	最小
+Slot 	格位 
+items is not an array	items 不是数组
+:\nNo description available.	：\n没有可用说明。
+Edit...	编辑...
+Pick	选取
+Preset 	预设 
+amountMax	amountMax
+amountMin	amountMin
+presets is not an object	presets 不是对象
+Add Requirement	添加需求
+Item	物品
+requirements is not an object	requirements 不是对象
+<->	<->
+Pick a sound for 	为以下项选择声音 
+Sound set to 	已设为声音 
+ / 	 / 
+Back	返回
+Editing 	正在编辑 
+/	/
+Custom Data	自定义数据
+Custom Data Editor	自定义数据编辑器
+Custom UI draw error: 	自定义界面绘制出错： 
+DarkwoodCustomizer	DarkwoodCustomizer
+Enemy Spawner	敌人生成器
+Hotbar	快捷栏
+Item Quickpick	物品快速拾取
+Item Spawner	物品生成器
+Open Container	打开容器
+Player Effect Manager	玩家效果管理器
+Player Inventory	玩家背包
+UI Manager	界面管理器
+Effect Manager	效果管理器
+Effect Manager:\nApplies and removes effects on the player. Duration 0 keeps the effect forever, what the modifier does depends on the effect type, the interval is used by effects that tick over time. The ? buttons next to each field explain them, the game ID of the effect is the type name.\nEffects are saved to your custom config as you get them.	效果管理器：\n在玩家身上应用和移除效果。时长为 0 会永久保留效果；强度做什么取决于效果类型；间隔用于按时间触发的效果。每个字段旁的 ? 按钮会解释它，效果的游戏 ID 就是类型名。\n获得效果时会保存到你的自定义配置中。
+Effects are applied to the player. Duration 0 means permanent. Active effects are marked in green.	效果会应用到玩家身上。时长为 0 表示永久。已激活的效果以绿色标记。
+Error removing effects: 	移除所有效果出错： 
+Remove All	移除全部
+Removed all effects	已移除所有效果
+, 	， 
+Character ID	角色 ID
+No saved position yet	尚无保存的位置
+Player not available yet	玩家尚不可用
+Quick spawn (click a name)	快速生成（点击名称）
+Save now	立即保存
+Saved position: 	已保存位置： 
+Spawn	生成
+Spawn on saved position	在保存的位置生成
+Custom Character Effects	自定义角色效果
+Custom Characters	自定义角色
+Custom Crafting Recipes	自定义制作配方
+Custom Items	自定义物品
+Custom Loot	自定义战利品
+Custom Random Inventories	自定义随机背包
+Amount must be at least 1	数量至少为 1
+Failed to give item {0} x{1} via custom UI: no free inventory slot and dropping it on the ground failed as well	给予物品 {0} x{1} 失败（自定义界面）：没有空闲背包格位，掉落在地上也失败了
+Gave {0}x {1}	已给予 {0}x {1}
+Giving item {0} x{1} via custom UI	正在通过自定义界面给予物品 {0} x{1}
+No item ID given	未给出物品 ID
+No room for {0}x {1} and it could not be dropped	没有空间容纳 {0}x {1}，也无法掉落
+Player not available	玩家不可用
+Successfully gave item {0} x{1} via custom UI	已成功通过自定义界面给予物品 {0} x{1}
+Unknown item: 	未知物品： 
+Amount	数量
+Amount must be a number	数量必须是数字
+Give Item	给予物品
+Item ID	物品 ID
+Player or items database not available yet	玩家或物品数据库尚不可用
+Search	搜索
+Failed to open custom UI: 	打开自定义界面失败： 
+Click an item to insert its ID into the selected slot editor	点击一个物品，将其 ID 填入所选格位的编辑框
+Item ID set to 	物品 ID 已设为 
+Items database not available yet	物品数据库尚不可用
+ to its default value	 ���复为默认值
+: 	： 
+Error resetting 	重置出错 
+Failed to reset 	重置失败 
+Reset 	重置 
+Saved cursor position 	已保存光标位置 
+Error saving: 	保存出错： 
+Saved 	已保存 
+ has no Character component, cannot spawn it this way	 没有 Character 组件，无法用这种方式生成
+ via custom UI	 （自定义界面）
+Character spawner not available	角色生成器不可用
+Could not find a free spot for 	找不到给以下角色的空位： 
+No character ID given	未给出角色 ID
+No saved position yet, press the Save Cursor Position key (default Shift + F4) or Save now first	尚无保存的位置，请先按保存光标位置的快捷键（默认 Shift + F4）或点击“立即保存”
+Spawned 	已生成 
+Spawning character 	正在生成角色 
+Unknown character: 	未知角色： 
+ at saved position	 ���保存的位置
+ at saved position via custom UI	 ���保存的位置（自定义界面）
+ at the saved position	 ���该保存位置
+Could not spawn 	无法生成 
+Saved position is outside the world	已保存的位置在世界边界之外
+All windows reset to default	所有窗口已重置为默认
+Apply	应用
+Invalid numbers for 	以下窗口的数字无效： 
+Position and size per window. Drag title bars to move, drag the bottom-right corner to resize.	各窗口的位置与大小。拖动标题栏移动，拖动右下角调整大小。
+Reset All	全部重置
+ + 	 + 
+(1) is day (8:01), (900) is (18:00), (1440) is end of night (set it to 1439 and then disable set time)	(1) 是白天 (8:01)，(900) 是 (18:00)，(1440) 是夜晚结束（设为 1439 后再关闭设定时间）
+2x is twice as fast drainage, 1x is as fast as normal, 0.5x is half as fast	2x 是两倍耗油，1x 与正常一样，0.5x 是一半耗油
+All crafting recipes cost nothing when enabled.	启用后，所有制作配方都不消耗材料。
+Amount of health regenerated per tick	每次跳数恢复的生命值
+Amount of stamina drained per tick when running. Amount of stamina you will lose when running. Raising this value will make your stamina drain more per tick, lowering it will make your stamina drain less per tick.	奔跑时每次跳数消耗的耐力，即奔跑时你会损失的耐力。提高该值会让每跳消耗更多耐力，降低则更少。
+Amount of stamina regenerated per tick. Amount of stamina you will gain each time your stamina regenerates. Raising this value will make your stamina regenerate more per tick, lowering it will make your stamina regenerate less per tick.	每次跳数恢复的耐力，即每次耐力恢复时你获得的耐力。提高该值会让每跳恢复更多耐力，降低则更少。
+Changes the zoom factor of the camera, lower values is zoomed out, higher values is zoomed in	改变相机缩放倍数，数值越小视野越远，越大越近
+Damage dealt by beartraps (and mutated traps) when they trigger\nOnly applies when the damage modification is enabled above	捕兽夹（含变异陷阱）触发时造成的伤害\n仅在启用上方的伤害修改时有效
+Damage dealt by chaintraps when they trigger\nOnly applies when the damage modification is enabled above	锁链陷阱触发时造成的伤害\n仅在启用上方的伤害修改时有效
+Disables Postprocess FX for the camera	禁用相机的后期特效
+Disables all HUD/UI	禁用所有 HUD/界面
+Disables the floor gore that spawns and kills you at night if not in a shelter. Requires Save Reload	禁用夜间不待在庇护所就会生成并杀死你的地面血迹。需要重载存档
+Disables the healthbar for immersion	为沉浸感禁用血条
+Disables the lives for immersion	为沉浸感禁用命数
+Disables the skill bar (current effects) for immersion	为沉浸感禁用技能条（当前效果）
+Disables the stamina bar for immersion	为沉浸感禁用耐力条
+Disables the vignette around your vision	禁用视野四周的暗角
+Doesn't let time get any higher	不让时间继续前进
+Duration of the effect in seconds, 0 means permanent	效果持续秒数，0 表示永久
+Effect type to apply or remove with the buttons below. Any CharacterEffectType enum name works, e.g. speed, strength, nightVision, poison, bleeding, invulnerability	下方按钮要应用或移除的效果类型。任意 CharacterEffectType 枚举名都可以，例如 speed、strength、nightVision、poison、bleeding、invulnerability
+Effects will be saved to your custom config as you get them	获得效果时会保存到你的自定义配置中
+Enable Hotbar Modification\nRequires reload of save to take effect (Return to Menu > Load Save)	启用快捷栏修改\n需要重载存档才会生效（返回菜单 > 载入存档）
+Enable Traders Modification	启用商贩修改
+Enable Workbench Modification.	启用工作台修改。
+Enable this section of the mod, This section does not require restarts	启用模组的这一部分，本部分无需重启
+Enable this section of the mod, This section does require save reloads	启用模组的这一部分，本部分需要重载存档
+Enable this section of the mod, affects barricades (windows and doors) and traps\nMost options here do not require a save reload, exceptions are noted in their descriptions	启用模组的这一部分，作用于路障（窗户和门）与陷阱\n这里的大多数选项无需重载存档，例外会在说明中注明
+Enable this section of the mod, you can edit the Loot in Customs/CustomLoot.json	启用模组的这一部分，你可以在 Customs/CustomLoot.json 中编辑战利品
+Enable this section of the mod, you can edit the RandomInventories in Customs/CustomRandomInventories.json	启用模组的这一部分，你可以在 Customs/CustomRandomInventories.json 中编辑随机背包
+Enable this section of the mod, you can edit the characters in Customs/CustomCharacters.json	启用模组的这一部分，你可以在 Customs/CustomCharacters.json 中编辑角色
+Enable this to make the generator have infinite fuel	启用后发电机拥有无限燃料
+Enable this to use the config for time of day below	启用后使用下方的时刻配置
+Enables the barricade health multiplier below\nApplies to new barricades and existing ones on the next save load	启用下方的路障生命倍率\n对新路障和下次读档后的现有路障生效
+Enables the beartrap damage override below\nWhen enabled, the damage value is applied to beartraps (and mutated traps), 0 = 0 damage	启用下方的捕兽夹伤害覆盖\n启用后，伤害值会应用到捕兽夹（含变异陷阱），0 = 无伤害
+Enables the chaintrap damage override below\nWhen enabled, the damage value is applied to chaintraps, 0 = 0 damage	启用下方的锁链陷阱伤害覆盖\n启用后，伤害值会应用到锁链陷阱，0 = 无伤害
+Enables the negative trait: Deal less damage when stamina is low	启用负面特质：耐力低时伤害更低
+Enables the negative trait: Decreased accuracy	启用负面特质：命中率下降
+Enables the negative trait: Healing items are less effective	启用负面特质：治疗物品效果更差
+Enables the negative trait: Increased vulnerability to poison	启用负面特质：更易中毒
+Enables the negative trait: Longer recovery after exhausting yourself	启用负面特质：力竭后恢复更久
+Enables the negative trait: Sight gets worse when receiving damage	启用负面特质：受伤时视力变差
+Enables the negative trait: Staying in dark areas at night can be dangerous	启用负面特质：夜间待在暗处会有危险
+Enables the option below	启用下方选项
+Enables the skill that increases your vitality	启用提升生命上限的技能
+Enables the skill that lets you become invisible to enemies when staying still	启用静止不动时对敌人隐身的技能
+Enables the skill that lets you heal by eating mushrooms	启用吃蘑菇回血的技能
+Enables the skill that lets you heal by standing next to electric light	启用站在电灯旁回血的技能
+Enables the skill that lets you learn your current location on the map	启用在地图上得知自身位置的技能
+Enables the skill that lets you restore health by eating wood	启用吃木头回血的技能
+Enables the skill that lets you run without losing stamina for a short time	启用短时间奔跑不消耗耐力的技能
+Enables the skill that lets you scare off nearby enemies once a day	启用每日一次吓退附近敌人的技能
+Enables the skill that lets you see all around you for about a minute	启用约一分钟内环顾四周的技能
+Enables the skill that lets you see farther	启用看得更远的技能
+Enables the skill that makes you deal double melee damage when close to death	启用濒死时近战伤害翻倍的技能
+Enables the skill that makes your blood hurt enemies	启用让血液伤害敌人的技能
+Enables the skill that prevents you from triggering traps once a day	启用每日一次不会触发陷阱的技能
+Enables this section of the mod	启用模组的这一部分
+Gives the above item with this specified amount	以指定数量给予上述物品
+Gives this item ID when enabling the below toggle	启用下方开关时给予该物品 ID
+Heals damaged barricades (windows and doors) over time, applies to all barricaded windows and doors	随时间治疗受损的路障（窗户和门），对所有被路障封住的窗和门生效
+How many percent of the max barricade health is healed per tick	每次跳数恢复最大路障生命的百分比
+If set to true you can't get stunned, your cursor will reset color but remember that you're still charged, it just doesn't show it	设为 true 后你不会被硬直打断，光标颜色会复原但记住你身上仍有蓄力，只是不显示
+In-game minutes before a consumed mushroom respawns at its original position\n1440 = one full in-game day\nOnly used when Per Day is disabled	被采走的蘑菇在其原始位置重生前的游戏内分钟数\n1440 = 一个完整游戏日\n仅在关闭“每日”时使用
+In-game minutes before an emptied container respawns with fresh loot\n1440 = one full in-game day\nOnly used when Per Day is disabled	被清空的容器带着新战利品重生前的游戏内分钟数\n1440 = 一个完整游戏日\n仅在关闭“每日”时使用
+Interval in seconds between health regeneration ticks	生命恢复跳数之间的秒数间隔
+Interval of the effect in seconds, used by effects like poison and bleed	效果的间隔秒数，用于中毒、流血之类的效果
+Items are written into Customs/CustomItems.json as the game loads them, the in-game editor is the Custom Items window\nLoad Mod Defaults First decides whether the mod's own defaults in ModDefaults/CustomItems.json are applied before your file	游戏加载物品时，物品会被写入 Customs/CustomItems.json，游戏内编辑器是自定义物品窗口\n“先加载模组默认值”决定是否在应用你的文件前先应用 ModDefaults/CustomItems.json 中模组自带的默认值
+Launch a save once to generate the config\nDo not add more attacks than what was added by default, it'll cancel the damage modification since it'll cause an indexing error\nBarricadeDamage is restricted from being loaded when the value is 0\nin the case of a character having barricadedamage but my plugin cant read it, it will assign 0\nso if anything goes wrong with barricadedamage this makes sure something like a dog will still be able to deal damage to barricades	先载入一次存档以生成配置\n不要添加比默认更多的攻击，否则会引发索引错误而取消伤害修改\n当 BarricadeDamage 值为 0 时受限加载\n若角色有 barricadedamage 但插件读不到，会赋值为 0\n这样即使 barricadedamage 出问题，也能保证狗之类的角色仍能对路障造成伤害
+Launch a save once to generate the config\nThis section also dictates the items traders have\nNew objects will be added when they load, ex. wolfman wont be added until the game loads their randominventory\nAdditional Note: You won't see changes until the next appearance of that type of inventory, I recommend starting a new save with 0.01 time scaling to generate NightTrader and WolfMan trades	先载入一次存档以生成配置\n本部分也决定商贩持有哪些物品\n新对象会在加载时被添加，例如在游戏加载狼人的随机背包前不会添加狼人\n另外：在该类背包下次出现之前看不到变化，建议用 0.01 时间缩放开新档来生成夜间商贩和狼人的交易
+Launch a save once to generate the config\nThis section dictates which items will be added to the loot tables of inventories, set replace to true to remove the base game items.	先载入一次存档以生成配置\n本部分决定会向背包的战利品表中添加哪些物品，把 replace 设为 true 可移除原版物品。
+Lets you pass through walls	让你穿过墙壁
+Logs original and modified values for barricades and traps, useful to verify the section works	记录路障和陷阱的原始值与修改值，便于确认本部分生效
+Makes you invisible to creatures, they will stop attacking you and ignore you. Toggleable with the hotkey in the Hotkeys section	使你对生物隐身，它们会停止攻击并忽略你。可用快捷键分区中的按键切换
+Makes you invulnerable and on every update makes your health maximized	使你无敌，并在每次更新时把生命补满
+Modifier of the effect, what it does depends on the effect type, e.g. speed 2 means double speed	效果的强度，作用取决于效果类型，例如 speed 2 表示双倍速度
+Multiplier for health regen value	生命恢复量的倍率
+Multiplier for how often the night creature spawner ticks. 2 ticks twice as often, 0.5 half as often. 1 is the default	夜间生物生成器跳数的倍率。2 表示两倍频繁，0.5 表示一半频繁。默认 1
+Multiplier for the day creature spawn chance roll. 2 makes each day spawn point twice as likely to spawn, 0.5 half as likely. 1 is the default	白天生物生成概率掷点的倍率。2 让每个白天生成点的生成概率翻倍，0.5 减半。默认 1
+Multiplies the amount of creatures each day biome spawns. 2 doubles the day creatures, 0.5 halves it. 1 is the default	乘以每个白天生态生成的生物数量。2 使白天生物翻倍，0.5 减半。默认 1
+Multiplies the amount of enemies in each night scenario. 2 doubles the enemies that can spawn during the night, 0.5 halves it. 1 is the default	乘以每个夜间场景的敌人数量。2 使夜间能生成的敌人翻倍，0.5 减半。默认 1
+Multiplies the max health of barricades (windows and doors) when they are barricaded\n1 = default, 2 = double health, 0.5 = half health\nOnly applies to new barricades or existing ones on the next save load	乘以路障（窗户和门）在被封住时的最大生命\n1 = 默认，2 = 双倍生命，0.5 = 一半生命\n仅对新路障或下次读档后的现有路障生效
+Multiplies your run speed by this value	用该值乘以你的奔跑速度
+Number for all item max durability to be set to.	所有物品最大耐久要设置成的数值。
+Number for all item stack sizes to be set to.	所有物品堆叠数量要设置成的数值。
+Number that determines slots in Crafting window downward.	决定制作窗口向下格位数的数值。
+Number that determines slots in Crafting window to the right.	决定制作窗口向右格位数的数值。
+Number that determines slots in Hotbar downward.\nRequires reload of save to take effect (Return to Menu > Load Save)	决定快捷栏向下格位数的数值。\n需要重载存档才会生效（返回菜单 > 载入存档）
+Number that determines slots in Hotbar to the right.\nRequires reload of save to take effect (Return to Menu > Load Save)	决定快捷栏向右格位数的数值。\n需要重载存档才会生效（返回菜单 > 载入存档）
+Number that determines slots in Traders downward.	决定商贩向下格位数的数值。
+Number that determines slots in Traders to the right.	决定商贩向右格位数的数值。
+Number that determines slots in inventory downward	决定背包向下格位数的数值
+Number that determines slots in inventory to the right	决定背包向右格位数的数值
+Number that determines slots in workbench downward	决定工作台向下格位数的数值
+Number that determines slots in workbench to the right	决定工作台向右格位数的数值
+On every update makes your stamina maximized	每次更新时把耐力补满
+Pixels offset on the X axis (left negative/right positive) for the buy window	购买窗口的 X 轴像素偏移（左负/右正）
+Pixels offset on the X axis (left negative/right positive) for the close button	关闭按钮的 X 轴像素偏移（左负/右正）
+Pixels offset on the X axis (left negative/right positive) for the sell window	出售窗口的 X 轴像素偏移（左负/右正）
+Pixels offset on the X axis (left negative/right positive) for the trader inventory window	商贩背包窗口的 X 轴像素偏移（左负/右正）
+Pixels offset on the X axis (left negative/right positive) for the workbench crafting window	工作台制作窗口的 X 轴像素偏移（左负/右正）
+Pixels offset on the X axis (left negative/right positive) for the workbench storage	工作台储物的 X 轴像素偏移（左负/右正）
+Pixels offset on the Z axis (up positive/down negative) for the buy window	购买窗口的 Z 轴像素偏移（上正/下负）
+Pixels offset on the Z axis (up positive/down negative) for the close button	关闭按钮的 Z 轴像素偏移（上正/下负）
+Pixels offset on the Z axis (up positive/down negative) for the sell window	出售窗口的 Z 轴像素偏移（上正/下负）
+Pixels offset on the Z axis (up positive/down negative) for the trader inventory window	商贩背包窗口的 Z 轴像素偏移（上正/下负）
+Pixels offset on the Z axis (up positive/down negative) for the workbench crafting window	工作台制作窗口的 Z 轴像素偏移（上正/下负）
+Pixels offset on the Z axis (up positive/down negative) for the workbench storage	工作台储物的 Z 轴像素偏移（上正/下负）
+Seconds before a triggered beartrap resets itself and can trap again	捕兽夹触发后自行重置并可再次夹住的秒数
+Seconds before a triggered chaintrap resets itself and can trap again	锁链陷阱触发后自行重置并可再次触发前的秒数
+Seconds between each barricade heal tick	每次路障自愈跳数之间的秒数
+Set players' sight, affects farsight only	设置玩家视距，仅影响远视
+Set players' sight, affects normal sight only	设置玩家视距，仅影响普通视距
+Set the day time interval in seconds, aka how many seconds to wait before updating the time.\nLower values make time pass faster, higher values make time pass slower.\nBe cautious: very high values make this option update very slowly, higher values make time update slower.	设置白天的时间间隔秒数，即更新一次时间前要等多少秒。\n数值越低时间流逝越快，越高越慢。\n注意：过高的数值会让该选项更新得很慢，越高时间更新越慢。
+Set the night time interval in seconds, aka how many seconds to wait before updating the time.\nLower values make time pass faster, higher values make time pass slower.\nBe cautious: very high values make this option update very slowly, higher values make time update slower, which includes calculating when the night starts.	设置夜间的时间间隔秒数，即更新一次时间前要等多少秒。\n数值越低时间流逝越快，越高越慢。\n注意：过高的数值会让该选项更新得很慢，越高时间更新越慢，其中也包括计算夜晚何时开始。
+Set to true to apply the effect specified above to the player, resets back to false after applying	设为 true 可对玩家应用上方指定的效果，应用后自动复位为 false
+Set to true to remove all effects from the player, resets back to false after removing	设为 true 可移除玩家的所有效果，移除后自动复位为 false
+Set to true to remove the effect type specified above from the player, resets back to false after removing	设为 true 可从玩家身上移除上方指定的效果类型，移除后自动复位为 false
+Set to true to spawn the character specified above, resets back to false after spawning	设为 true 可生成上方指定的角色，生成后自动复位为 false
+Set your max health	设置你的最大生命值
+Set your max stamina	设置你的最大耐力
+Set your players' FoV (370 recommended, set to 720 if you want to always see everything)	设置你的视野(FoV)（建议 370，若想一直看到所有东西请设为 720）
+Set your run speed	设置你的奔跑速度
+Set your walk speed	设置你的行走速度
+Spawns this character (enemy) type around the player when enabling the below toggle	启用下方开关时在玩家周围生成该角色（敌人）类型
+Thank you for downloading my mod, every config is explained in it's description above it.\nIf a config doesn't have comments above it, it's probably an old config that was in a previous version.\nAdditionally the wiki can be found on the github for help using the custom x (json) features.	感谢下载我的模组，每个配置项都在它上方的说明中解释过。\n如果某项配置上方没有注释，它很可能是旧版本遗留项。\n另外，GitHub 上有 wiki，可帮助你使用自定义 x（json）功能。
+The mods' version, read only value for you	模组版本，对你而言是只读值
+This section is responsible for custom recipes. If you're in chapter 2 keep in mind that some recipes might load on 2nd opening, it's because of how the game loads items	本部分负责自定义配方。如果你在第二章，请记住有些配方可能要第二次打开才会加载，这是游戏加载物品的方式导致的
+This section is responsible for skills, by enabling the above you also disable all skills in the game, you need to enable the ones you want	本部分负责技能，启用上方项会同时禁用游戏中的所有技能，你需要启用想要的那些
+Try to load unused items anyway\nWARNING: This will most likely result in your workbench breaking, use at your own risk	仍然尝试加载未使用的物品\n警告：这很可能会弄坏你的工作台，风险自负
+When enabled, a triggered beartrap (or mutated trap) resets itself after the configured time so it can trap again\nThe trap stays in the world in its triggered state until it recharges	启用后，已触发的捕兽夹（含变异陷阱）会在设定时间后自行重置，从而再次夹住\n陷阱会保持已触发状态留在世界中，直到恢复
+When enabled, a triggered chaintrap is placed back at the same spot after the configured time so it can trap again\nThe trap disappears like vanilla when it triggers, leaving only the chain on its victim, and the respawn works across saving and loading	启用后，已触发的锁链陷阱会在设定时间后放回同一位置，从而再次触发\n陷阱触发时会像原版一样消失，只在受害者身上留下锁链，重生于存档读档后依然有效
+When enabled, emptied containers (drawers, cabinets, etc.) respawn with fresh loot\nThe timer is in in-game minutes and persists across saves	启用后，被清空的容器（抽屉、柜子等）会带着新战利品重生\n计时以游戏内分钟计，并在存档后保留
+When enabled, emptied containers respawn once per day (at the start of the new day) instead of on a timer\nOverrides the Respawn Time setting	启用后，被清空的容器每天重生一次（新一天开始时），而不是按计时\n覆盖“重生时间”设置
+When enabled, enemies cannot damage barricades (windows and doors)\nOnly the player can damage them, explosions are also blocked	启用后，敌人无法伤害路障（窗户和门）\n只有玩家能破坏它们，爆炸也会被阻挡
+When enabled, every creature always knows exactly where the player is and relentlessly hunts them down, even through walls	启用后，所有生物始终确切知道玩家位置并无情地追杀，甚至穿墙
+When enabled, mushrooms respawn after being consumed or harvested\nThe timer is in in-game minutes and persists across saves	启用后，蘑菇在被采走或采食后会重生\n计时以游戏内分钟计，并在存档后保留
+When enabled, mushrooms respawn once per day (at the start of the new day) instead of on a timer\nOverrides the Respawn Time setting	启用后，蘑菇每天重生一次（新一天开始时），而不是按计时\n覆盖“重生时间”设置
+When enabled, the Player FoV above is only applied during the night\nThe game's default FoV is used during the day, so you get normal vision in daylight and the wide FoV only in the dark	启用后，上方的玩家视野仅在夜间应用\n白天使用游戏默认视野，这样白天视力正常，只在暗处才有加宽视野
+Whether or not to load mod defaults first and then customs you have\nDon't worry about duplicates, they will be overwritten	是否先加载模组默认值再加载你的自定义项\n不用担心重复，重复项会被覆盖
+Whether or not to remove slots that are outside the inventory you set. For example, you set your inventory to 9x9 (81 slots) but you had a previous mod do something bigger and you have something like 128 slots extra enabling this option will remove those excess slots and bring it down to 9x9 (81)	是否移除超出所设背包之外的格位。例如你把背包设为 9x9（81 格），但之前有模组做得更大、多出 128 个格位，启用此项会移除多余格位并降回 9x9（81）
+Whether or not to reset well constantly	是否持续重置水井
+Whether the custom items from Customs/CustomItems.json are applied to the game\nDisable this to keep the game's own item values, the rest of the Items section still works	是否把 Customs/CustomItems.json 中的自定义物品应用到游戏\n禁用它可保留游戏自身的物品数值，物品分区的其余部分仍然有效
+Whether to draw the infinite stamina effect	是否绘制无限耐力效果
+Whether to log debug messages for when a json file is reloaded	是否在 JSON 文件被重载时输出调试消息
+Whether to log debug messages, includes player information on load/change for now.	是否输出调试消息，目前包括载入/变更时的玩家信息。
+Whether to log every character, called when the game is load the specific character\nRS=Run Speed, WS=Walk Speed\nRead the extended documentation in the Characters config	是否记录每个角色，在游戏加载该角色时调用\nRS=奔跑速度，WS=行走速度\n扩展文档见角色配置
+Whether to log every item, only called when the game is loading the specific item\nItems loaded by the game are saved to ItemLog.log and any items the mod changes are also logged to the bepinex log	是否记录每个物品，只在游戏加载该物品时调用\n游戏加载的物品会保存到 ItemLog.log，模组修改过的物品也会写入 bepinex 日志
+Whether to log every time a custom recipe is added to the workbench	是否在每次向工作台添加自定义配方时记录日志
+Whether to use a global max durability for all items.	是否对所有物品使用全局最大耐久。
+Whether to use a global stack size for all items.	是否对所有物品使用全局堆叠数量。
+Your vision no longer gets blocked by walls, you can see creatures and objects behind them	你的视线不再被墙挡住，能看到墙后的生物和物体
+false = beartrap disarm gives a beartrap\ntrue = beartrap disarm gives 3 scrap metal	false = 拆解捕兽夹得到捕兽夹\ntrue = 拆解捕兽夹得到 3 个废铁
+false = chaintrap disarm gives a chaintrap\ntrue = chaintrap disarm gives 2 scrap metal	false = 拆解锁链陷阱得到锁链陷阱\ntrue = 拆解锁链陷阱得到 2 个废铁
+givesamount only works for some items, not sure what dictates this.	givesamount 只对部分物品有效，不确定由什么决定。
+Characters/Enable Section	角色/启用本节
+Characters/Note	角色/说明
+Crafting/Enable Crafting Recipes Modification	制作/启用制作配方修改
+Crafting/Load Mod Defaults First	制作/先加载模组默认值
+Crafting/Note1	制作/说明1
+Crafting/Note2	制作/说明2
+Crafting/Try to load unused items	制作/尝试加载未使用物品
+CustomItems/Enable Section	自定义物品/启用本节
+CustomItems/Note	自定义物品/说明
+Effects/Enable Section	效果/启用本节
+Effects/Note	效果/说明
+Items/Load Mod Defaults First	Items/先加载模组默认值
+Loot/Enable Section	战利品/启用本节
+Loot/Note	战利品/说明
+RandomInventories/Enable Section	随机背包/启用本节
+RandomInventories/Note	随机背包/说明
+Camera/Camera Zoom Factor	相机/相机缩放倍数
+Camera/Disable Post FX	相机/禁用后期特效
+Camera/Disable Vignette	相机/禁用暗角
+Camera/Enable Section	相机/启用本节
+Crafting/Enable Free Crafting	制作/启用免费制作
+Defenses/Barricade Heal Interval	防御/路障自愈间隔
+Defenses/Barricade Heal Percent	防御/路障自愈百分比
+Defenses/Barricade Health Modification	防御/路障生命修改
+Defenses/Barricade Health Multiplier	防御/路障生命倍率
+Defenses/BearTrap Auto Recharge	防御/捕兽夹自动重置
+Defenses/BearTrap Damage	防御/捕兽夹伤害
+Defenses/BearTrap Recharge Time	防御/捕兽夹重置时间
+Defenses/BearTrap Recover Items	防御/捕兽夹回收物品
+Defenses/BearTrap Recovery	防御/捕兽夹回收
+Defenses/ChainTrap Auto Recharge	防御/锁链陷阱自动重置
+Defenses/ChainTrap Damage	防御/锁链陷阱伤害
+Defenses/ChainTrap Recharge Time	防御/锁链陷阱重置时间
+Defenses/ChainTrap Recover Items	防御/锁链陷阱回收物品
+Defenses/ChainTrap Recovery	防御/锁链陷阱回收
+Defenses/Enable Barricade Healing	防御/启用路障自愈
+Defenses/Enable BearTrap Damage Modification	防御/启用捕兽夹伤害修改
+Defenses/Enable ChainTrap Damage Modification	防御/启用锁链陷阱伤害修改
+Defenses/Enable Debug Logs	防御/启用调试日志
+Defenses/Enable Section	防御/启用本节
+Defenses/Only Player Can Damage Barricades	防御/仅玩家可破坏路障
+Enemies/Creature Enemy Multiplier During Daytime	敌人/白天敌人数量倍率
+Enemies/Creature Enemy Multiplier During Nighttime	敌人/夜间敌人数量倍率
+Enemies/Creature Spawn Chance During Daytime	敌人/白天生物生成概率
+Enemies/Creature Spawn Chance During Nighttime	敌人/夜间生物生成概率
+Enemies/Creatures always know where player is	敌人/生物始终知道玩家位置
+Enemies/Disable Night Floor Gore (Requires Save Reload)	敌人/禁用夜间地面血迹（需重载存档）
+Hotkeys/Open Custom Data	快捷键/打开自定义数据
+Hotkeys/Open Customizer UI	快捷键/打开自定义器界面
+Hotkeys/Open Effect Manager	快捷键/打开效果管理器
+Hotkeys/Open Enemy Spawner	快捷键/打开敌人生成器
+Hotkeys/Open Inventory Editor	快捷键/打开背包编辑器
+Hotkeys/Open Item Spawner	快捷键/打开物品生成器
+Hotkeys/Open UI Manager	快捷键/打开界面管理器
+Hotkeys/Save Cursor Position	快捷键/保存光标位置
+Hotkeys/Toggle Free Crafting	快捷键/切换免费制作
+Hotkeys/Toggle Godmode	快捷键/切换无敌模式
+Hotkeys/Toggle HUD/UI	快捷键/切换界面/HUD
+Hotkeys/Toggle Infinite Stamina	快捷键/切换无限耐力
+Hotkeys/Toggle Invisible	快捷键/切换隐身
+Hotkeys/Toggle Noclip	快捷键/切换穿墙(Noclip)
+Hotkeys/Toggle Time Stop	快捷键/切换时间停止
+Inventories/Crafting Window Down Slots	背包/制作窗口下侧格位
+Inventories/Crafting Window Right Slots	背包/制作窗口右侧格位
+Inventories/Crafting Window X Offset	背包/制作窗口 X 偏移
+Inventories/Crafting Window Z Offset	背包/制作窗口 Z 偏移
+Inventories/Enable Crafting Modification	背包/启用制作修改
+Inventories/Enable Hotbar Modification	背包/启用快捷栏修改
+Inventories/Enable Inventory Modification	背包/启用背包修改
+Inventories/Enable Trader Modification	背包/启用商贩修改
+Inventories/Enable Workbench Modification	背包/启用工作台修改
+Inventories/Hotbar Down Slots	背包/快捷栏下侧格位
+Inventories/Hotbar Right Slots	背包/快捷栏右侧格位
+Inventories/Inventory Down Slots	背包/背包下侧格位
+Inventories/Inventory Right Slots	背包/背包右侧格位
+Inventories/Remove Excess Slots	背包/移除多余格位
+Inventories/Storage X Offset	背包/储物 X 偏移
+Inventories/Storage Z Offset	背包/储物 Z 偏移
+Inventories/Trader Down Slots	背包/商贩下侧格位
+Inventories/Trader Right Slots	背包/商贩右侧格位
+Inventories/TraderBuy Window X Offset	背包/购买窗口 X 偏移
+Inventories/TraderBuy Window Z Offset	背包/购买窗口 Z 偏移
+Inventories/TraderClose Button X Offset	背包/关闭按钮 X 偏移
+Inventories/TraderClose Button Z Offset	背包/关闭按钮 Z 偏移
+Inventories/TraderInventory Window X Offset	背包/商贩背包窗口 X 偏移
+Inventories/TraderInventory Window Z Offset	背包/商贩背包窗口 Z 偏移
+Inventories/TraderSell Window X Offset	背包/出售窗口 X 偏移
+Inventories/TraderSell Window Z Offset	背包/出售窗口 Z 偏移
+Inventories/Workbench Down Slots	背包/工作台下侧格位
+Inventories/Workbench Right Slots	背包/工作台右侧格位
+Items/Enable Global Max Durability	Items/启用全局最大耐久
+Items/Enable Global Stack Size	Items/启用全局堆叠数量
+Items/Enable Section	Items/启用本节
+Items/Global Max Durability	Items/全局最大耐久
+Items/Global Stack Resize	Items/全局堆叠数量
+Loot/Enable Loot Respawn	战利品/启用战利品重生
+Loot/Enable Mushroom Respawn	战利品/启用蘑菇重生
+Loot/Loot Respawn Per Day	战利品/每日战利品重生次数
+Loot/Loot Respawn Time	战利品/战利品重生时间
+Loot/Mushroom Respawn Per Day	战利品/每日蘑菇重生次数
+Loot/Mushroom Respawn Time	战利品/蘑菇重生时间
+Player/Can see behind walls	玩家/透视墙体
+Player/Cant Get Interrupted	玩家/攻击不被打断
+Player/Enable Godmode	玩家/启用无敌模式
+Player/Enable Noclip	玩家/启用穿墙(Noclip)
+Player/Enable Section	玩家/启用本节
+Player/Health Regen Interval	玩家/生命再生间隔
+Player/Health Regen Modifier	玩家/生命再生倍率
+Player/Health Regen Value	玩家/生命再生量
+Player/Infinite Stamina	玩家/无限耐力
+Player/Infinite Stamina Effect	玩家/无限耐力效果
+Player/Invisible	玩家/隐身
+Player/Max Health	玩家/最大生命值
+Player/Max Stamina	玩家/最大耐力
+Player/Player Eagle Eye Distance	玩家/玩家鹰眼视距
+Player/Player FoV	玩家/玩家视野(FoV)
+Player/Player FoV at Night Only	玩家/仅在夜间应用玩家视野
+Player/Player Sight Distance	玩家/玩家视距
+Player/Run Speed	玩家/奔跑速度
+Player/Run Speed Modifier	玩家/奔跑速度倍率
+Player/Stamina Drain Value	玩家/耐力消耗量
+Player/Stamina Regen Value	玩家/耐力回复量
+Player/Walk Speed	玩家/行走速度
+Time/Daytime Flow	时间/白天流速
+Time/Enable Section	时间/启用本节
+Time/Nighttime Flow	时间/夜间流速
+Time/Reset Well	时间/重置水井
+Time/Set Current Time	时间/设定当前时间
+Time/Set Time	时间/设定时间
+Time/Stop Time	时间/停止时间
+UI/Disable Healthbar	界面/禁用血条
+UI/Disable Lives	界面/禁用命数
+UI/Disable Skillbar (current effects)	界面/禁用技能条（当前效果）
+UI/Disable Staminabar	界面/禁用耐力条
+UI/Disable UI/HUD	界面/禁用界面/HUD
+UI/Enable Section	界面/启用本节
+Characters	角色
+Passive	被动
+Positive I	正面 I
+Positive II	正面 II
+Positive III	正面 III
+Positive IV	正面 IV
+Negative I	负面 I
+Negative II	负面 II
+Negative III	负面 III
+Negative IV	负面 IV
+  None	  无
+N/A	—

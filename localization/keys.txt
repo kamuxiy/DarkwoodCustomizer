@@ -1,0 +1,163 @@
+Apply Effect
+Barricade Heal Interval
+Barricade Heal Percent
+Barricade Health Modification
+Barricade Health Multiplier
+BearTrap Auto Recharge
+BearTrap Damage
+BearTrap Recharge Time
+BearTrap Recover Items
+BearTrap Recovery
+Camera Zoom Factor
+Can see behind walls
+Cant Get Interrupted
+ChainTrap Auto Recharge
+ChainTrap Damage
+ChainTrap Recharge Time
+ChainTrap Recover Items
+ChainTrap Recovery
+Crafting Window Down Slots
+Crafting Window Right Slots
+Crafting Window X Offset
+Crafting Window Z Offset
+Creature Enemy Multiplier During Daytime
+Creature Enemy Multiplier During Nighttime
+Creature Spawn Chance During Daytime
+Creature Spawn Chance During Nighttime
+Creatures always know where player is
+Daytime Flow
+Disable Healthbar
+Disable Lives
+Disable Night Floor Gore (Requires Save Reload)
+Disable Post FX
+Disable Skillbar (current effects)
+Disable Staminabar
+Disable UI/HUD
+Disable Vignette
+Effect Duration
+Effect Interval
+Effect Modifier
+Effect Type
+Enable Acid Blood
+Enable Adrenaline
+Enable Appetite
+Enable Barricade Healing
+Enable BearTrap Damage Modification
+Enable Careful Step
+Enable ChainTrap Damage Modification
+Enable Chameleon
+Enable Crafting Modification
+Enable Crafting Recipes Modification
+Enable Debug Logs
+Enable Debug Logs for Characters
+Enable Debug Logs for Items
+Enable Debug Logs for Workbench
+Enable Eagle Eye
+Enable Fearful
+Enable Free Crafting
+Enable Global Max Durability
+Enable Global Stack Size
+Enable Godmode
+Enable Hotbar Modification
+Enable Inventory Modification
+Enable Json Reload Messages
+Enable Loot Respawn
+Enable Moth
+Enable Mushroom Healing
+Enable Mushroom Respawn
+Enable Navigator
+Enable Noclip
+Enable Poison Vulnerability
+Enable Runner
+Enable Scream
+Enable Section
+Enable Shadows
+Enable Shaky Hands
+Enable Third Eye
+Enable Trader Modification
+Enable Vitality
+Enable Weak Lungs
+Enable Weak Regeneration
+Enable Weakness
+Enable Workbench Modification
+Enable modification of skills
+Generator Infinite Fuel
+Generator Modifier
+Give Item Amount
+Give Item Button
+Give Item with Name
+Global Max Durability
+Global Stack Resize
+Health Regen Interval
+Health Regen Modifier
+Health Regen Value
+Hotbar Down Slots
+Hotbar Right Slots
+Infinite Stamina
+Infinite Stamina Effect
+Inventory Down Slots
+Inventory Right Slots
+Invisible
+Load Mod Defaults First
+Loot Respawn Per Day
+Loot Respawn Time
+Max Health
+Max Stamina
+Mushroom Respawn Per Day
+Mushroom Respawn Time
+Nighttime Flow
+Note
+Note1
+Note2
+Only Player Can Damage Barricades
+Open Custom Data
+Open Customizer UI
+Open Effect Manager
+Open Enemy Spawner
+Open Inventory Editor
+Open Item Spawner
+Open UI Manager
+Player Eagle Eye Distance
+Player FoV
+Player FoV at Night Only
+Player Sight Distance
+README
+Remove All Effects
+Remove Effect
+Remove Excess Slots
+Reset Well
+Run Speed
+Run Speed Modifier
+Save Cursor Position
+Set Current Time
+Set Time
+Spawn Character
+Spawn Character with Name
+Stamina Drain Value
+Stamina Regen Value
+Stop Time
+Storage X Offset
+Storage Z Offset
+Thank you
+Toggle Free Crafting
+Toggle Godmode
+Toggle HUD/UI
+Toggle Infinite Stamina
+Toggle Invisible
+Toggle Noclip
+Toggle Time Stop
+Trader Down Slots
+Trader Right Slots
+TraderBuy Window X Offset
+TraderBuy Window Z Offset
+TraderClose Button X Offset
+TraderClose Button Z Offset
+TraderInventory Window X Offset
+TraderInventory Window Z Offset
+TraderSell Window X Offset
+TraderSell Window Z Offset
+Try to load unused items
+Version
+Walk Speed
+Workbench Down Slots
+Workbench Right Slots

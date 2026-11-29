@@ -1,3 +1,6 @@
+> **This file is the upstream English README of the original project.**
+> This repository is a **Simplified Chinese localization fork** — the plugin UI and the config are translated, see [README.md](README.md) (Chinese) and [LOCALIZATION.md](LOCALIZATION.md) for how it is done and how to re-apply it after upstream updates.
+
 # DarkwoodCustomizer
 
 DarkwoodCustomizer is a versatile mod that lets you tailor nearly every aspect of your Darkwood experience. From item
