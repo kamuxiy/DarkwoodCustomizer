@@ -497,7 +497,7 @@ Failed to open custom UI: 	打开自定义界面失败：
 Click an item to insert its ID into the selected slot editor	点击一个物品，将其 ID 填入所选格位的编辑框
 Item ID set to 	物品 ID 已设为 
 Items database not available yet	物品数据库尚不可用
- to its default value	 ���复为默认值
+ to its default value	 恢复为默认值
 : 	： 
 Error resetting 	重置出错 
 Failed to reset 	重置失败 
@@ -514,9 +514,9 @@ No saved position yet, press the Save Cursor Position key (default Shift + F4) o
 Spawned 	已生成 
 Spawning character 	正在生成角色 
 Unknown character: 	未知角色： 
- at saved position	 ���保存的位置
- at saved position via custom UI	 ���保存的位置（自定义界面）
- at the saved position	 ���该保存位置
+ at saved position	 在保存的位置
+ at saved position via custom UI	 在保存的位置（自定义界面）
+ at the saved position	 在该保存位置
 Could not spawn 	无法生成 
 Saved position is outside the world	已保存的位置在世界边界之外
 All windows reset to default	所有窗口已重置为默认
